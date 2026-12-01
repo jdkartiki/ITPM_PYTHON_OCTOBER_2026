@@ -1,0 +1,158 @@
+[
+    {
+        "amount": 1000,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-10-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Travel",
+        "note": "Bus pass",
+        "date": "2026-10-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Travel",
+        "note": "Bus pass",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Bills",
+        "note": "Electricity",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Travel",
+        "note": "Trip",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Bills",
+        "note": "Electricity",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Travel",
+        "note": "Bus pass",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Bills",
+        "note": "Electricity",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Travel",
+        "note": "Trip",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Bills",
+        "note": "Electricity",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Travel",
+        "note": "Bus pass",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Bills",
+        "note": "Electricity",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Travel",
+        "note": "Trip",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Bills",
+        "note": "Electricity",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Food",
+        "note": "Lunch",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Travel",
+        "note": "Bus pass",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Bills",
+        "note": "Electricity",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Food",
+        "note": "Dinner",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Travel",
+        "note": "Trip",
+        "date": "2026-11-30"
+    },
+    {
+        "amount": 1000,
+        "category": "Bills",
+        "note": "Electricity",
+        "date": "2026-11-30"
+    }
+]

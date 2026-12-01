@@ -1,0 +1,3 @@
+1.Cultural Diversity: India is a melting pot of religions, languages, and traditions, where festivals like Diwali and Holi are celebrated with immense joy.
+2.Democratic Setup: It is the world’s largest democracy, having gained independence from British rule on August 15, 1947.
+Python was conceived in the late 1980s by Dutch programmer Guido van Rossum at the Centrum Wiskunde & Informatica (CWI) in the Netherlands. It was created as a successor to the ABC programming language with the capability of handling exceptions and interfacing with the Amoeba operating system.

@@ -1,0 +1,1 @@
+Python was conceived in the late 1980s by Dutch programmer Guido van Rossum at the Centrum Wiskunde & Informatica (CWI) in the Netherlands. It was created as a successor to the ABC programming language with the capability of handling exceptions and interfacing with the Amoeba operating system.
