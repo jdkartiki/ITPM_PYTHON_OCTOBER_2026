@@ -1,0 +1,20 @@
+[
+    {
+        "patient_id": "101",
+        "name": "demo",
+        "age": 20,
+        "gender": "male"
+    },
+    {
+        "patient_id": "102",
+        "name": "Ram",
+        "age": 30,
+        "gender": "Male"
+    },
+    {
+        "patient_id": "103",
+        "name": "Priya",
+        "age": 20,
+        "gender": "Female"
+    }
+]

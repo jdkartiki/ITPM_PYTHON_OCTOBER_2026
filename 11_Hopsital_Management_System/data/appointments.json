@@ -1,0 +1,16 @@
+[
+    {
+        "appointment_id": "1",
+        "patient_id": "101",
+        "doctor": "ajay",
+        "date": "2026-12-12",
+        "created_at": "2026-12-03 11:18:19"
+    },
+    {
+        "appointment_id": "1",
+        "patient_id": "102",
+        "doctor": "Dr. Jay",
+        "date": "2026-12-12",
+        "created_at": "2026-12-03 11:23:50"
+    }
+]
